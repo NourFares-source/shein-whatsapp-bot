@@ -1,0 +1,3 @@
+@echo off
+echo Activating Virtual Environment for Shein Bot...
+cmd /k "venv\Scripts\activate.bat"
